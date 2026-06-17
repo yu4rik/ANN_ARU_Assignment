@@ -1,4 +1,4 @@
-# ANN_ARU_Assignment
+# AI-Based Sudomotor Dysfunction Assessment Pipeline
 
 This notebook implements a complete end-to-end backend AI pipeline for quantitative assessment of sudomotor dysfunction from Sudometrics (Neuropad) test card images.
 
